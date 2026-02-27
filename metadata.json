@@ -1,0 +1,7 @@
+{
+  "name": "BFD - Bone Fracture Detector",
+  "description": "An advanced AI-powered X-ray analysis tool that detects bone fractures and provides personalized precautions and nutritional advice for recovery.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
